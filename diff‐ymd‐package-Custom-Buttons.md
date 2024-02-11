@@ -12,7 +12,7 @@ Welcome to the [diff-ymd-package](https://github.com/farhan7reza7/diff-ymd-packa
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-farhan7reza7-blue)](https://www.linkedin.com/in/farhan7reza7/)
 
 
-### For more information, support or help, contact us:
+### For support or help, contact us:
 [![Farhan Reza's GitHub](https://img.shields.io/badge/GitHub-FarhanReza-blue)](https://github.com/farhan7reza7)
 [![Farhan Reza's LinkedIn](https://img.shields.io/badge/LinkedIn-FarhanReza-blue)](https://www.linkedin.com/in/farhan7reza7/)
 
