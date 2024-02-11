@@ -1,6 +1,6 @@
 Welcome to the [diff-ymd-package](https://github.com/farhan7reza7/diff-ymd-package.git) wiki👋
 
-### `For more information:`
+### `For diff-ymd-package Documentation:`
 [See `diff-ymd-package Documentation`](https://farhan7reza7.github.io/diff-ymd-package/global.html)
 
 ### For more information, support or help, contact us:
