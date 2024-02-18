@@ -9,3 +9,4 @@
 *   [Custom Buttons](/farhan7reza7/diff-ymd-package/wiki/diff%E2%80%90ymd%E2%80%90package-Custom-Buttons)
 *   [History](/farhan7reza7/diff-ymd-package/wiki/diff%E2%80%90ymd%E2%80%90package-History)
 *   [License](/farhan7reza7/diff-ymd-package/wiki/diff%E2%80%90ymd%E2%80%90package-License)
+*   [GitHub registry steps](https://github.com/farhan7reza7/diff-ymd-package/wiki/Github-Packages-registry-Steps)
