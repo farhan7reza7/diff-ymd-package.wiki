@@ -10,3 +10,5 @@
 *   [History](/farhan7reza7/diff-ymd-package/wiki/diff%E2%80%90ymd%E2%80%90package-History)
 *   [License](/farhan7reza7/diff-ymd-package/wiki/diff%E2%80%90ymd%E2%80%90package-License)
 *   [GitHub registry steps](https://github.com/farhan7reza7/diff-ymd-package/wiki/Github-Packages-registry-Steps)
+*   [Supported versions script tags](https://github.com/farhan7reza7/diff-ymd-package/wiki/Supported-versions-script-tags)
+*   [CDN based example](https://github.com/farhan7reza7/diff-ymd-package/wiki/CDN-based-example)
