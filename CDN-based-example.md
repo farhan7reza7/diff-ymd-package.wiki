@@ -25,6 +25,7 @@ Welcome to the [diff-ymd-package](https://github.com/farhan7reza7/diff-ymd-packa
       const Formatter = new DatesYMD(date1, date2); // DatesYMD global constructor
 
       // Or can use DatesYMD global object diffDates method
+      
       //const Formatter = DatesYMD.diffDates(date1, date2); // Can use any
 
 
