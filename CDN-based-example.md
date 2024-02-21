@@ -46,6 +46,10 @@ Use diff-ymd-package Methods on created instance(Formatter)
 
 <a href="https://github.com/farhan7reza7/diff-ymd-package#use-methods-to-format-difference">Use Methods to format difference, See here</a>
 
+**Get `Built in  codes` `for using` diff-ymd-package `any Method` on `created instance(Formatter)`**
+
+[Get Built in codes here](https://github.com/farhan7reza7/diff-ymd-package/wiki/Built-in--codes)
+
 ### For more information, support or help, contact us:
 [![Farhan Reza's GitHub](https://img.shields.io/badge/GitHub-FarhanReza-blue)](https://github.com/farhan7reza7)
 [![Farhan Reza's LinkedIn](https://img.shields.io/badge/LinkedIn-FarhanReza-blue)](https://www.linkedin.com/in/farhan7reza7/)
