@@ -2,6 +2,7 @@
 *   [Overview](/farhan7reza7/diff-ymd-package/wiki/diff%E2%80%90ymd%E2%80%90package-Overview)
 *   [Installation](/farhan7reza7/diff-ymd-package/wiki/diff%E2%80%90ymd%E2%80%90package-Installation)
 *   [Usages](/farhan7reza7/diff-ymd-package/wiki/diff%E2%80%90ymd%E2%80%90package-Usages)
+*   [API References](https://github.com/farhan7reza7/diff-ymd-package/wiki/API-References)
 *   [API Documentation](/farhan7reza7/diff-ymd-package/wiki/diff%E2%80%90ymd%E2%80%90package-API-Documentation)
 *   [documentation](/farhan7reza7/diff-ymd-package/wiki/diff%E2%80%90ymd%E2%80%90package-documentation)
 *   [Best Practices guides](/farhan7reza7/diff-ymd-package/wiki/diff%E2%80%90ymd%E2%80%90package-Best-Practices-guides)
