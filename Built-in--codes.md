@@ -6,7 +6,7 @@ Welcome to the [diff-ymd-package](https://github.com/farhan7reza7/diff-ymd-packa
 
 ```javascript
 // format output in aY bM cD format
-const result = Formatter.formattedYMD(); // Output: "1Y 11M 30D"
+const result = Formatter.formattedYMD(); // Output: "1Y 11M 30D"(depends on your inputs)
 
 ```
 
@@ -14,7 +14,7 @@ const result = Formatter.formattedYMD(); // Output: "1Y 11M 30D"
 
 ```javascript
 // create format of your choice
-const customizedFormat = Formatter.customizeFormat('Y', 'Ms', 'Ds', '-'); // Output: "1Y-11Ms-30Ds"
+const customizedFormat = Formatter.customizeFormat('Y', 'Ms', 'Ds', '-'); // Output: "1Y-11Ms-30Ds"(depends on your inputs)
 
 ```
 
@@ -22,7 +22,7 @@ const customizedFormat = Formatter.customizeFormat('Y', 'Ms', 'Ds', '-'); // Out
 
 ```javascript
 // return an array having years, months, days, and the formatted difference
-const resultArray = Formatter.diffArray(); // Output: [1, 11, 30, '1Y 11M 30D']
+const resultArray = Formatter.diffArray(); // Output: [1, 11, 30, '1Y 11M 30D'](depends on your inputs)
 
 ```
 
@@ -30,7 +30,7 @@ const resultArray = Formatter.diffArray(); // Output: [1, 11, 30, '1Y 11M 30D']
 
 ```javascript
 // Calculate the difference in months
-const monthsDifference = Formatter.diffInMonths(); // Output: 23
+const monthsDifference = Formatter.diffInMonths(); // Output: 23(depends on your inputs)
 
 ```
 
@@ -38,7 +38,7 @@ const monthsDifference = Formatter.diffInMonths(); // Output: 23
 
 ```javascript
 // Calculate the difference in weeks
-const weeksDifference = Formatter.diffInWeeks(); // Output: 104
+const weeksDifference = Formatter.diffInWeeks(); // Output: 104(depends on your inputs)
 
 ```
 
@@ -46,7 +46,7 @@ const weeksDifference = Formatter.diffInWeeks(); // Output: 104
 
 ```javascript
 // Calculate the difference in days
-const daysDifference = Formatter.diffInDays(); // Output: 729
+const daysDifference = Formatter.diffInDays(); // Output: 729(depends on your inputs)
 
 ```
 
@@ -54,7 +54,7 @@ const daysDifference = Formatter.diffInDays(); // Output: 729
 
 ```javascript
 // Calculate the difference in years
-const yearsDifference = Formatter.diffInYears(); // Output: 1
+const yearsDifference = Formatter.diffInYears(); // Output: 1(depends on your inputs)
 
 ```
 
@@ -62,7 +62,7 @@ const yearsDifference = Formatter.diffInYears(); // Output: 1
 
 ```javascript
 // Calculate the difference in hours
-const hoursDifference = Formatter.diffInHours(); // Output: 17496
+const hoursDifference = Formatter.diffInHours(); // Output: 17496(depends on your inputs)
 
 ```
 
@@ -70,7 +70,7 @@ const hoursDifference = Formatter.diffInHours(); // Output: 17496
 
 ```javascript
 // Calculate the difference in minutes
-const minutesDifference = Formatter.diffInMinutes(); // Output: 1049760
+const minutesDifference = Formatter.diffInMinutes(); // Output: 1049760(depends on your inputs)
 
 ```
 
@@ -78,7 +78,7 @@ const minutesDifference = Formatter.diffInMinutes(); // Output: 1049760
 
 ```javascript
 // Calculate the difference in seconds
-const secondsDifference = Formatter.diffInSeconds(); // Output: 62985600
+const secondsDifference = Formatter.diffInSeconds(); // Output: 62985600(depends on your inputs)
 
 ```
 
