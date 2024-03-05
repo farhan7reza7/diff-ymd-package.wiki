@@ -2,7 +2,20 @@ Welcome to the [diff-ymd-package](https://github.com/farhan7reza7/diff-ymd-packa
 
 ### Welcome to the `supported versions script tags` of `diff-ymd-package`!
 
-## Version 3.0.0(`Latest`)
+## Version 3.1.1(`Latest`)
+
+```html
+    <script src="https://cdn.jsdelivr.net/npm/diff-ymd-package@3.1.1/lib/index.min.js"></script>
+
+```
+## Version 3.1.0
+
+```html
+    <script src="https://cdn.jsdelivr.net/npm/diff-ymd-package@3.1.0/lib/index.min.js"></script>
+
+```
+
+## Version 3.0.0
 
 ```html
     <script src="https://cdn.jsdelivr.net/npm/diff-ymd-package@3.0.0/lib/index.min.js"></script>
