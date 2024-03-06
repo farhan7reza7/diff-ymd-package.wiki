@@ -17,24 +17,39 @@ Welcome to the [diff-ymd-package](https://github.com/farhan7reza7/diff-ymd-packa
   <body>
 
     <script>
-      // Use diff-ymd-package DatesYMD constructor or DatesYMD global object to create an instance
+      /* Use diff-ymd-package DatesYMD constructor or DatesYMD global object or diff as method of Global Date Object to create an instance*/
 
       const date1 = '2022-01-01';
       const date2 = '2023-12-31';
-
+      
+      /* Using DatesYMD constructor */
       const Formatter = new DatesYMD(date1, date2); // DatesYMD global constructor
 
-      // Or can use DatesYMD global object diffDates method
+      /* Using DatesYMD global object `diffDates` method
+
+      // Can use `diffDates` method on `DatesYMD` where DatesYMD acts as global Object 
       
-      //const Formatter = DatesYMD.diffDates(date1, date2); // Can use any
+       const Formatter = DatesYMD.diffDates(date1, date2); // Can use any
+
+      */
 
 
-      // Use diff-ymd-package Methods on created instance(Formatter)
+      /* Using diff as method of Global Date Object 
+
+      const DateInstance = new Date(date1); // create Global Date instance
+
+      const Formatter = DateInstance.diff(date2); //create an instance to `calculates the difference` between `Date instance` and the `date passed to it`
+
+      */
+
+
+
+      /* Use diff-ymd-package Methods on created instance(Formatter) */
 
      </script>
 
      <!-- Or not mix html with javascript -->
-     <!-- For this include a script tag for script using diff-ymd-package -->
+     <!-- For this include a script tag for loading script using diff-ymd-package -->
      <!-- example: <script src="format-difference.js"></script> -->
 
   </body>
