@@ -9,7 +9,7 @@ Welcome to the [diff-ymd-package](https://github.com/farhan7reza7/diff-ymd-packa
   <head>
     <!-- Download diff-ymd-package from CDN -->
     
-    <script src="https://cdn.jsdelivr.net/npm/diff-ymd-package@2.2.1/lib/index.min.js">
+    <script src="https://cdn.jsdelivr.net/npm/diff-ymd-package@3.1.4/lib/index.min.js">
     </script>
 
   </head>
